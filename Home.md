@@ -3,13 +3,13 @@
 
 ***
 ## Here's a list of changes and additions compared to the base Sharp Editor!
-### General tab
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/code.png) General tab
 ***
-### Advanced tab
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGEditorSharp.Core/images/16x16/advancedrepeat.png) Advanced tab
 ***
-### Data tab
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/variable.png) Data tab
 ***
-### Stage tab
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/stage.png) Stage tab
 ***
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/task.png) Task tab
 ***
@@ -58,3 +58,22 @@ Creates a boss chargeball effect (similar as to those debuting in DDC).
 `Arguments: Position (x, y), Keep time (number), Contract time (number), Radius (number), Ways (number), Angle (number), Color (RGB), Rotation velocity (number)`
 
 ![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870060150646505502/LuaSTGEditorSharp_IQxe1b5LAk.png)
+
+***
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/bulletdefine.png) Bullet tab
+***
+
+***
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/laserdefine.png) Laser tab
+***
+
+***
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/objectdefine.png) Object tab
+***
+![Unit Preserve node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/unitpreserve.png) **Unit Preserve node** 
+
+Preserves an unit even if said unit is set to be killed/deleted (or impede a collision event).
+
+`Arguments: Unit (target/string)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870064591210700850/LuaSTGEditorSharp_wmwyCnEaXb.png)
