@@ -77,3 +77,26 @@ Preserves an unit even if said unit is set to be killed/deleted (or impede a col
 `Arguments: Unit (target/string)`
 
 ![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870064591210700850/LuaSTGEditorSharp_wmwyCnEaXb.png)
+
+***
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/loadimage.png) Graphics tab
+***
+![Load Texture node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/loadtexture.png) **Load Texture node** 
+
+Loads a texture from a given path.
+
+`Arguments: Path (path), Resource name (string), Mipmap (bool)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870067342074331236/LuaSTGEditorSharp_dzAjNYSEYw.png)
+
+***
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/loadbgm.png) Audio tab
+***
+![Set Pace node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/setpace.png) **Set pace node** 
+
+Sets the music pace.
+
+`Arguments: Start time (seconds/number), pace time (seconds/number)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870068848773201920/LuaSTGEditorSharp_mJzSoAnHVf.png)
+
