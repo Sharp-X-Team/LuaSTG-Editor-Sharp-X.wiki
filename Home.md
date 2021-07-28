@@ -92,7 +92,7 @@ Loads a texture from a given path.
 ***
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/loadbgm.png) Audio tab
 ***
-![Set Pace node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/setpace.png) **Set pace node** 
+![Set Pace node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/setpace.png) **Set pace node** _(ExPlus exclusive by default)_
 
 Sets the music pace.
 
