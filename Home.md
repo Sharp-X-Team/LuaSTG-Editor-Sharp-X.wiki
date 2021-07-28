@@ -47,3 +47,14 @@ Creates an enemy charge effect.
 `Arguments: Position (x, y), Radius (number), Color (RGB), Time (number), Mode (number), Mute (bool)`
 
 ![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870058978149802034/LuaSTGEditorSharp_VFCTJdHHcV.png)
+
+***
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/bossdefine.png) Boss tab
+***
+![Chargeball node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/chargeball.png) **Chargeball node** 
+
+Creates a boss chargeball effect (similar as to those debuting in DDC).
+
+`Arguments: Position (x, y), Keep time (number), Contract time (number), Radius (number), Ways (number), Angle (number), Color (RGB), Rotation velocity (number)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870060150646505502/LuaSTGEditorSharp_IQxe1b5LAk.png)
