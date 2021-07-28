@@ -2,7 +2,7 @@
 ![Splash image](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGEditorSharp/SplashScreen.png)
 
 ***
-## Here's a list of changes and additions compared to the base Sharp Editor!
+## Here's a list of changes and additions of nodes compared to the base Sharp Editor!
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/code.png) General tab
 ***
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGEditorSharp.Core/images/16x16/advancedrepeat.png) Advanced tab
@@ -51,7 +51,7 @@ Creates an enemy charge effect.
 ***
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/bossdefine.png) Boss tab
 ***
-![Chargeball node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/chargeball.png) **Chargeball node** 
+![Chargeball node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/chargeball.png) **Chargeball node** _(ExPlus exclusive by default)_
 
 Creates a boss chargeball effect (similar as to those debuting in DDC).
 
@@ -100,3 +100,18 @@ Sets the music pace.
 
 ![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870068848773201920/LuaSTGEditorSharp_mJzSoAnHVf.png)
 
+***
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/render4v.png) Render tab
+***
+
+***
+### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/patch.png) Project tab
+***
+## New functionality features
+### Custom editor output file naming
+
+You can now choose what name you want to give to your editor output. You can change this in Settings > Compiler.
+
+`Arguments: Name (string)` _(requires ".lua" at the end of the name)_
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870069659918012498/unknown.png)
