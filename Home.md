@@ -112,6 +112,6 @@ Sets the music pace.
 
 You can now choose what name you want to give to your editor output. You can change this in Settings > Compiler.
 
-`Arguments: Name (string)` _(requires ".lua" at the end of the name)_
+`Arguments: Name (string)`
 
 ![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/870069659918012498/unknown.png)
