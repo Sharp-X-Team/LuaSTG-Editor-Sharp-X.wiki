@@ -304,3 +304,30 @@ For example, if you are using a node that will only work with ExPlus' THlib whil
 `Arguments: Ignore (bool)`
 
 ![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871439490491760650/unknown.png)
+
+### New help window (work in progress)
+
+![Help window about tab](https://cdn.discordapp.com/attachments/828242818291335209/871459457501102110/LuaSTGEditorSharp_Uvjs3joJy8.png)
+![Help window general tab, folder tab](https://cdn.discordapp.com/attachments/828242818291335209/871459850838749214/LuaSTGEditorSharp_isnigiEIhO.png)
+
+### Expanded bullet type menu
+
+![Bullet type menu](https://cdn.discordapp.com/attachments/828242818291335209/871460431175245904/LuaSTGEditorSharp_HybcSelMPQ.png)
+
+### New input menus
+
+* Align input
+
+![Align input menu](https://cdn.discordapp.com/attachments/828242818291335209/871460774160269352/LuaSTGEditorSharp_qedC5M1OfQ.png)
+
+* Balloon type input
+
+![Balloon type input menu](https://cdn.discordapp.com/attachments/828242818291335209/871461141581287454/LuaSTGEditorSharp_1MXnCRgMNU.png)
+
+* Font type input
+
+![Font type input menu](https://cdn.discordapp.com/attachments/828242818291335209/871461588262076416/LuaSTGEditorSharp_tNjg8MW1CW.png)
+
+* TTF type input
+
+![TTF type input menu](https://cdn.discordapp.com/attachments/828242818291335209/871462140618342410/LuaSTGEditorSharp_eeeJvBxgSj.png)
