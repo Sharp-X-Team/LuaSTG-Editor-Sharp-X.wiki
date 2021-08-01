@@ -301,6 +301,6 @@ You can now choose what name you want to give to your editor output. You can cha
 
 For example, if you are using a node that will only work with ExPlus' THlib while using the -x plugin/DLL, the editor will warn you before letting you place that node. You can change this in Settings > General.
 
-`Arguments: Enable (bool)`
+`Arguments: Ignore (bool)`
 
 ![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871439490491760650/unknown.png)
