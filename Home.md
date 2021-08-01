@@ -75,6 +75,8 @@ A more advanced version of the sentence node.
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/laserdefine.png) Laser tab
 ***
 
+(changed the Sampling parameter to the Thunder (bool) parameter in the define bent laser node's on init())
+
 ***
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/objectdefine.png) Object tab
 ***
@@ -222,7 +224,7 @@ Loads a texture from a given path.
 
 ![Load Font node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/loadfont.png) **Load Font node** 
 
-Loads a font from a given path. _(Requires a font image with the same name as the one required inside the .fnt)_
+Loads a font from a given path. _(Requires a font image with the same name as the one required inside the .fnt)_ _(It is not affected by the Archive node, it'll automatically create a "font/" folder inside the mod file)_
 
 `Arguments: Path (path), Resource name (string), Mipmap (bool)`
 
@@ -230,7 +232,7 @@ Loads a font from a given path. _(Requires a font image with the same name as th
 
 ![Load Font Image node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/loadfontimage.png) **Load Font Image node** 
 
-Loads a font image from a given path.
+Loads a font image from a given path. _(It is not affected by the Archive node, it'll automatically create a "font/" folder inside the mod file)_
 
 `Arguments: Path (path), Resource name (string)`
 
@@ -238,7 +240,7 @@ Loads a font image from a given path.
 
 ![Load TTF node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/loadttf.png) **Load TTF node** 
 
-Loads a TTF/OTF/etc file from a given path.
+Loads a TTF/OTF/etc file from a given path. _(It is not affected by the Archive node, it'll automatically create a "font/" folder inside the mod file)_
 
 `Arguments: Path (path), Resource name (string), Width/Height (number, number)`
 
@@ -258,6 +260,30 @@ Sets the music pace.
 ***
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/render4v.png) Render tab
 ***
+
+![Set View Mode node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/setviewmode.png) **Set View Mode node**
+
+Sets the view mode (ui/world/3d).
+
+`Arguments: View mode (string)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871454653529858118/LuaSTGEditorSharp_kSkl5hmhAP.png)
+
+![Render Text node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/rendertext.png) **Render Text node**
+
+Renders text (using .fnt).
+
+`Arguments: Font name (string), Text (string), Position (x, y), Scale (number), Align (number)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871455406097055754/LuaSTGEditorSharp_aj27Nm86iG.png)
+
+![Render TTF node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/renderttf.png) **Render TTF node**
+
+Renders TTF text.
+
+`Arguments: Font name (string), Text (string), Left (number), Right (number), Bottom (number), Top (number), Format (???), Color (ARGB), Scale (number)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871455941336375306/LuaSTGEditorSharp_IwdXri2IvI.png)
 
 ***
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/patch.png) Project tab
