@@ -133,9 +133,81 @@ Sets an object's hitbox values.
 
 Sets an object's collision detection.
 
-`Arguments: Unit (target/string), Enabled (bool)`
+`Arguments: Unit (target/string), Collision (bool)`
 
 ![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871446797346828288/LuaSTGEditorSharp_AtPo5ovhus.png)
+
+![Set Object Border Autodeletion node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/objectbound.png) **Set Object Border Autodeletion node** 
+
+Sets an object's bound.
+
+`Arguments: Unit (target/string), Bound (bool)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871447804445343795/LuaSTGEditorSharp_mj2wYsgQgu.png)
+
+![Set Object Border Shuttle node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/objectshuttle.png) **Set Object Border Shuttle node** 
+
+Sets an object's shuttle behavior (makes it teleport to the other side of the screen once it crosses the border).
+
+`Arguments: Shuttle times (number)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871448328511049758/LuaSTGEditorSharp_yQocA2mCUg.png)
+
+![Set Object Border Rebounce node](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/objectrebounce.png) **Set Object Border Rebounce node** 
+
+Sets an object's rebounce behavior (makes it bounce off the screen edges).
+
+`Arguments: Rebounce times (number)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871450519795826708/LuaSTGEditorSharp_JIr3Qt1o0G.png)
+
+![Set Object XY Velocity](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/objectxyvel.png) **Set Object XY Velocity node** 
+
+Sets an object's X and Y velocity.
+
+`Arguments: Unit (target/string), Speed (number, number)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871448996131004446/LuaSTGEditorSharp_FIEyXUqhZO.png)
+
+![Set Object XY Acceleration](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/objectavel.png) **Set Object XY Acceleration node** 
+
+Sets an object's X and Y acceleration.
+
+`Arguments: Unit (target/string), Speed (number, number)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871449261294899230/LuaSTGEditorSharp_W5Njpskjgk.png)
+
+![Set Object Omiga](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/objectomiga.png) **Set Object Omiga node** 
+
+Sets an object's omiga.
+
+`Arguments: Unit (target/string), Speed (number)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871449592263213066/LuaSTGEditorSharp_YQrIJ8TTkQ.png)
+
+![Set Object Group](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/objectgroup.png) **Set Object Group node** 
+
+Sets an object's group.
+
+`Arguments: Unit (target/string), Group (string)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871450000452903022/LuaSTGEditorSharp_7TbAkwrvhH.png)
+
+![Set Object Layer](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/objectlayer.png) **Set Object Layer node** 
+
+Sets an object's layer.
+
+`Arguments: Unit (target/string), Layer (string)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871450227213742170/LuaSTGEditorSharp_wgUWvfZBrW.png)
+
+![Set Object Visibility](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/objectvisibility.png) **Set Object Visibility node** 
+
+Sets an object's hide status.
+
+`Arguments: Unit (target/string), Hide (bool)`
+
+![Usage example](https://cdn.discordapp.com/attachments/828242818291335209/871450843445075978/LuaSTGEditorSharp_Gn734VXXSx.png)
 
 ***
 ### ![](https://raw.githubusercontent.com/zinoLath/LuaSTG-Editor-Sharp-X/main/LuaSTGNode.Legacy/images/16x16/loadimage.png) Graphics tab
