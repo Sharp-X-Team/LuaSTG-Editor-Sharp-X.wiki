@@ -3,6 +3,7 @@
 
 ***
 ## In the adjacted pages of this wiki, each one will show what are the changes from the base to the current version!
+## This page is outdaded, check the Sharp X site (WIP) for more: https://ryannthi.github.io/LuaSTG-Editor-Sharp-X/
 
 
 ## New functionality features
