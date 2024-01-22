@@ -1,4 +1,7 @@
-This is a placeholder for the custom node manual/examples header
+The Editor supports an experimental feature for adding user-made custom nodes.
+
+**!!Warning!! This is a very experimental feature at the moment, expect some crashes or disfunction, do NOT use it for full-fledged projects.**
+Another warning: Since this system uses a sandbox for loading lua files into the editor, be careful where you download custom nodes as the current system is not (yet) made to be secure. These lua files **can** inject malicious code.
 
 Creating a new node
 ====
