@@ -38,6 +38,7 @@ Example properties table:
 local properties = {
 	name = "My Node",
 	image = "folder.png",
+	isLeaf = true -- (Upcoming in 0.75.2)
 
 	Parameters = {
 		{"Unit", "self", "target"},
@@ -51,6 +52,7 @@ return properties
 Let's look at this line by line.
 * `name` (string) is the name displayed on the toolbox when you hover the icon.
 * `image` (string) is the icon displayed on the toolbox for this node. Currently, it doesn't support custom images, only already existing node images (this will be added in the future)
+* `isLeaf` (Upcoming in 0.75.2) (boolean) is an optional value, if set to true, this node won't be able to have children nodes.
 * `Parameters` (table) is the table of the node parameters. Inside this table, you must put tables with 3 arguments, in order: `name of the parameter`, `the default value`, `the input window type` (see <placeholder>)
 
 After populating this table, return it.
