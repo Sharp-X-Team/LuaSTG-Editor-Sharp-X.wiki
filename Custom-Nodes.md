@@ -38,7 +38,7 @@ Example properties table:
 local properties = {
 	name = "My Node",
 	image = "folder.png",
-	isLeaf = true -- (Upcoming in 0.75.2)
+	isLeaf = true, -- (Upcoming in 0.75.2)
 
 	Parameters = {
 		{"Unit", "self", "target"},
