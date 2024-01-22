@@ -1,4 +1,4 @@
-The Editor supports an experimental feature for adding user-made custom nodes without the need to recompile the entire editor.
+The Editor supports an experimental feature for adding basic user-made custom nodes without the need to recompile the entire editor. More complex nodes will be supporter in future updates.
 
 **!!Warning!! This is a very experimental feature at the moment, expect some crashes or disfunction, do NOT use it for full-fledged projects.**<br>
 **Another warning:** Since this system uses a sandbox for loading lua files into the editor, be careful where you download custom nodes as the current system is not (yet) made to be secure. These lua files **can** inject malicious code.
