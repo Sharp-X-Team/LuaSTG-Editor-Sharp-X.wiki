@@ -3,6 +3,8 @@ The Editor supports an experimental feature for adding basic user-made custom no
 **!!Warning!! This is a very experimental feature at the moment, expect some crashes or disfunction, do NOT use it for full-fledged projects.**<br>
 **Another warning:** Since this system uses a sandbox for loading lua files into the editor, be careful where you download custom nodes as the current system is not (yet) made to be secure. These lua files **can** inject malicious code.
 
+This page is updated for LuaSTG Editor Sharp-X 0.75.1.
+
 Creating a new node
 ====
 You can create a new node by creating a `<node name>.lua` file inside the `/CustomNodes/` folder (where the `Init.lua` file is.)
